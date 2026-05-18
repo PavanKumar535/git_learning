@@ -1,0 +1,13 @@
+First, I create the project folder and files like app.py. These exist in the working directory.
+
+Then I run git init, which converts the normal folder into a Git repository and creates the hidden .git folder that stores commit history, branches, configuration, and tracking information.
+
+Next, I use git add . to move all changed files from the working directory to the staging area. This prepares files for commit.
+
+Then I use git commit -m "message" to save the staged changes permanently in the local repository.
+
+After that, I connect the local repository to GitHub using git remote add origin <repo-url>.
+
+Finally, I use git push -u origin main to send the committed code to the remote GitHub repository.
+
+The -u flag remembers the branch connection for future pushes.
